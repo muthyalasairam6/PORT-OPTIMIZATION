@@ -1,0 +1,6 @@
+{
+  "name": "PortOpt AI",
+  "description": "Intelligent Port & Container-Terminal Optimisation Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
